@@ -189,7 +189,7 @@ def generate_quicklinks_html(csv_file_path, output_html_path="ACT-DistrictApplic
             <a href="https://atlanticcountyinstituteofthelpdesk.freshservice.com/support/catalog/items/547" target="_blank" rel="noopener noreferrer">
                 <span class="material-symbols-outlined">visibility_off</span> Website/Application Addition Request
             </a>
-            <a href="#" target="_blank" rel="noopener noreferrer">
+            <a href="https://atlanticcountyinstituteofthelpdesk.freshservice.com/support/catalog/items/543" target="_blank" rel="noopener noreferrer">
                 <span class="material-symbols-outlined">description</span> Knowledge Base Article Request
             </a>
         </div>
