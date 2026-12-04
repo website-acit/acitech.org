@@ -131,6 +131,20 @@ def generate_quicklinks_html(csv_file_path, output_html_path="ACT-DistrictApplic
             gap: 8px;
         }
 
+        .header-links {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-end;
+            gap: 4px;
+            font-size: 0.82rem;
+            line-height: 1.15;
+        }
+
+        .header-links a {
+            white-space: nowrap;
+        }
+
         .software-help-link {
             text-decoration: none;
             color: #888;
@@ -153,14 +167,15 @@ def generate_quicklinks_html(csv_file_path, output_html_path="ACT-DistrictApplic
             display: none;
         }
 
-        #help-link {
+        .header-links a {
             color: white;
             text-decoration: none;
             display: flex;
             align-items: center;
         }
 
-        #help-link span {
+        .header-links .material-symbols-outlined {
+            font-size: 1.2em;
             margin-right: 5px;
         }
     </style>
@@ -171,11 +186,12 @@ def generate_quicklinks_html(csv_file_path, output_html_path="ACT-DistrictApplic
             <input type="text" id="search-input" placeholder="Search Applications...">
         </div>
         <div class="header-links">
-            <div class="software-help-container">
-                <a id="help-link" href="https://atlanticcountyinstituteofthelpdesk.freshservice.com/support/catalog/items/547" target="_blank" rel="noopener noreferrer">
-                    <span class="material-symbols-outlined">visibility_off</span> Don't See Your Application
-                </a>
-            </div>
+            <a href="https://atlanticcountyinstituteofthelpdesk.freshservice.com/support/catalog/items/547" target="_blank" rel="noopener noreferrer">
+                <span class="material-symbols-outlined">visibility_off</span> Website/Application Addition Request
+            </a>
+            <a href="#" target="_blank" rel="noopener noreferrer">
+                <span class="material-symbols-outlined">description</span> Knowledge Base Article Request
+            </a>
         </div>
     </header>
     <div class="container">
