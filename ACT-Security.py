@@ -162,7 +162,7 @@ def generate_quicklinks_html(csv_file_path, output_html_path="ACT-Security.html"
                 name,link,iconName = row
 
                 if name and link and iconName:
-                    random_color = f"#{random.randint(0, 255):02x}{random.randint(0, 255):02x}{random.randint(0, 255):02x}"
+                    random_color = "#79282C"
                     item_html = f"""
         <div class="software-item" data-name="{name}">
             <a href="{link}" target="_blank" style="text-decoration: none; color: inherit;">
