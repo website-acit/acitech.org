@@ -199,14 +199,14 @@ def generate_quicklinks_html(csv_file_path, output_html_path="ACT-DistrictApplic
 """
 
             for row in reader:
-                name, link, knowledge_base_link, help_link = row
+                name, link, knowledge_base_link, help_link, icon = row
 
                 if name and link:
                     random_color = "#79282C"
                     html += f"""
             <div class="software-item" data-name="{name}">
                 <a href="{link}" target="_blank" style="text-decoration: none; color: inherit;">
-                    <span class="software-icon icon-atlas material-symbols-outlined" style="color: {random_color};">Apps</span>
+                    <span class="software-icon icon-atlas material-symbols-outlined" style="color: {random_color};">{icon}</span>
                     <div class="software-name">{name}</div>
                 </a>
                 <div class="software-help-container">
