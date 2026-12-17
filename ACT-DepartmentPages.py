@@ -161,7 +161,7 @@ def generate_quicklinks_html(csv_file_path, output_html_path="ACT-DepartmentPage
                     random_color = "#79282C"
                     html += f"""
         <div class="software-item" data-name="{name}">
-            <a href="{link}" target="_blank" style="text-decoration: none; color: inherit;">
+            <a href="{link}" style="text-decoration: none; color: inherit;">
                 <span class="software-icon icon-atlas material-symbols-outlined" style="color: {random_color};">{iconName}</span>
                 <div class="software-name">{name}</div>
             </a>
