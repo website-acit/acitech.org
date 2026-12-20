@@ -199,7 +199,7 @@ def generate_quicklinks_html(csv_file_path, output_html_path="ACT-DistrictApplic
 """
 
             for row in reader:
-                name, link, knowledge_base_link, help_link, icon = row
+                name, link, knowledge_base_link, help_link, icon = row[:5]
 
                 if name and link:
                     random_color = "#79282C"
@@ -256,4 +256,6 @@ def generate_quicklinks_html(csv_file_path, output_html_path="ACT-DistrictApplic
         print(f"An error occurred: {e}")
 
 # Example usage (replace 'your_file.csv' with the actual path to your CSV file)
-generate_quicklinks_html('ACT-DistrictApplications.csv')
+from pathlib import Path
+_directory = Path(__file__).resolve().parent
+generate_quicklinks_html(_directory / "ACT-DistrictApplications.csv", _directory / "ACT-DistrictApplications.html")

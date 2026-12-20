@@ -165,6 +165,7 @@ def generate_quicklinks_html(csv_file_path, output_html_path="ACT-DepartmentPage
                 <span class="software-icon icon-atlas material-symbols-outlined" style="color: {random_color};">{iconName}</span>
                 <div class="software-name">{name}</div>
             </a>
+            <a href="department-pages/{name.replace(' ', '-')}.html">Local department page</a>
             <div class="software-description">{name}</div>
         </div>
         """
