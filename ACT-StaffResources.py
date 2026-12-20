@@ -183,14 +183,14 @@ def generate_quicklinks_html(csv_file_path, output_html_path="ACT-StaffResources
 """
 
             for row in reader:
-                name, link = row
+                name, link, icon = row
 
                 if name and link:
                     random_color = "#79282C"
                     html += f"""
             <div class="software-item" data-name="{name}">
                 <a href="{link}" target="_blank" style="text-decoration: none; color: inherit;">
-                    <span class="software-icon icon-atlas icon-color material-symbols-outlined" style="color: {random_color};">category</span>
+                    <span class="software-icon icon-atlas icon-color material-symbols-outlined" style="color: {random_color};">{icon or "category"}</span>
                     <div class="software-name">{name}</div>
                 </a>
                 <div class="software-description">{name}</div>
