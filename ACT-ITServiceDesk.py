@@ -31,7 +31,7 @@ STYLE = """
         .featured { min-height: 140px; background: #79282c; color: white; }
         .featured .material-symbols-outlined { color: white; font-size: 48px; }
         .featured .name { font-size: 1.4rem; margin-top: 8px; }
-        .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 14px; }
+        .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 14px; }
         .grid .tile { min-height: 100px; }
         .grid .material-symbols-outlined { font-size: 32px; }
         .name { font-weight: bold; margin-top: 6px; line-height: 1.2; }
