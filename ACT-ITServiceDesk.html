@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACIT IT Service Desk</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <style>
+
+        * { box-sizing: border-box; }
+        body { font-family: sans-serif; margin: 0; background: #fff; color: #333; }
+        .container { max-width: 960px; margin: 20px auto; padding: 0 20px; }
+        .columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+        .section + .section { border-left: 1px solid #ddd; padding-left: 24px; }
+        .tile {
+            display: flex; flex-direction: column; align-items: center; justify-content: center;
+            text-align: center; background: #fff; border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, .1); padding: 12px;
+            color: #333; text-decoration: none; transition: transform .2s ease-in-out;
+            overflow-wrap: anywhere;
+        }
+        a.tile:hover, a.tile:focus-visible { transform: translateY(-3px); }
+        a.tile:focus-visible { outline: 2px solid #79282c; outline-offset: 2px; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            color: #79282c; line-height: 1;
+        }
+        .featured { min-height: 140px; background: #79282c; color: white; }
+        .featured .material-symbols-outlined { color: white; font-size: 48px; }
+        .featured .name { font-size: 1.4rem; margin-top: 8px; }
+        .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 14px; }
+        .grid .tile { min-height: 100px; }
+        .grid .material-symbols-outlined { font-size: 32px; }
+        .name { font-weight: bold; margin-top: 6px; line-height: 1.2; }
+        @media (max-width: 640px) {
+            .columns { grid-template-columns: 1fr; gap: 20px; }
+            .section + .section { border-left: 0; border-top: 1px solid #ddd; padding: 20px 0 0; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .tile { transition: none; }
+        }
+    </style>
+</head>
+<body>
+    <main class="container">
+        <div class="columns">
+        <section class="section" aria-label="Service Requests">
+            <a class="tile featured" href="https://atlanticcountyinstituteofthelpdesk.freshservice.com/support/catalog/items" target="_blank" rel="noopener noreferrer">
+                <span class="material-symbols-outlined" aria-hidden="true">support_agent</span>
+                <span class="name">Service Requests</span>
+            </a>
+            <div class="grid">
+                <a class="tile" href="https://servicedesk.acitech.org/support/catalog/items/606" target="_blank" rel="noopener noreferrer">
+                    <span class="material-symbols-outlined" aria-hidden="true">laptop_chromebook</span>
+                    <span class="name">Student Chromebook Support</span>
+                </a>
+                <a class="tile" href="https://servicedesk.acitech.org/support/catalog/items/379" target="_blank" rel="noopener noreferrer">
+                    <span class="material-symbols-outlined" aria-hidden="true">install_desktop</span>
+                    <span class="name">New Software Request</span>
+                </a>
+                <a class="tile" href="https://atlanticcountyinstituteofthelpdesk.freshservice.com/support/catalog/items/84" target="_blank" rel="noopener noreferrer">
+                    <span class="material-symbols-outlined" aria-hidden="true">web</span>
+                    <span class="name">Website Update Request</span>
+                </a>
+                <a class="tile" href="https://servicedesk.acitech.org/support/catalog/items/86" target="_blank" rel="noopener noreferrer">
+                    <span class="material-symbols-outlined" aria-hidden="true">block</span>
+                    <span class="name">Unblock or Block Website Request</span>
+                </a>
+                <a class="tile" href="https://acitech.jotform.com/243034263958965" target="_blank" rel="noopener noreferrer">
+                    <span class="material-symbols-outlined" aria-hidden="true">grading</span>
+                    <span class="name">Grade Change Request Form</span>
+                </a>
+                <a class="tile" href="https://servicedesk.acitech.org/support/tickets/new" target="_blank" rel="noopener noreferrer">
+                    <span class="material-symbols-outlined" aria-hidden="true">confirmation_number</span>
+                    <span class="name">Create a ticket</span>
+                </a>
+            </div>
+        </section>
+        <section class="section" aria-label="Knowledge Base">
+            <a class="tile featured" href="https://atlanticcountyinstituteofthelpdesk.freshservice.com/support/solutions/23000038225" target="_blank" rel="noopener noreferrer">
+                <span class="material-symbols-outlined" aria-hidden="true">local_library</span>
+                <span class="name">Knowledge Base</span>
+            </a>
+            <div class="grid">
+                <a class="tile" href="https://scribehow.com/o/bUZXFZiURq-a2982J8jxkg/viewer/Requesting_Device_Exchange_for_a_Student__G9fcPSEmTg6WDaOmFcKDhw?back_to=/workspace%23documents" target="_blank" rel="noopener noreferrer">
+                    <span class="material-symbols-outlined" aria-hidden="true">swap_horiz</span>
+                    <span class="name">Device Exchange for a Student</span>
+                </a>
+                <a class="tile" href="https://scribehow.com/o/bUZXFZiURq-a2982J8jxkg/viewer/Reset_a_Student_Password_on_ACIT_Service_Desk__UjqLRHPrQ-C1habodpvaTg?referrer=documents" target="_blank" rel="noopener noreferrer">
+                    <span class="material-symbols-outlined" aria-hidden="true">lock_reset</span>
+                    <span class="name">Reset Student Password</span>
+                </a>
+                <a class="tile" href="https://scribehow.com/o/bUZXFZiURq-a2982J8jxkg/viewer/Parent__Portal_Reset__cnULs0rMSp6o-MT2mhhA-g?referrer=documents" target="_blank" rel="noopener noreferrer">
+                    <span class="material-symbols-outlined" aria-hidden="true">family_restroom</span>
+                    <span class="name">Parent Portal Reset</span>
+                </a>
+                <a class="tile" href="https://atlanticcountyinstituteofthelpdesk.freshservice.com/support/solutions/articles/23000147947-Multifactor-Authentication-ACIT" target="_blank" rel="noopener noreferrer">
+                    <span class="material-symbols-outlined" aria-hidden="true">verified_user</span>
+                    <span class="name">Multifactor Authentication</span>
+                </a>
+            </div>
+        </section>
+        </div>
+    </main>
+</body>
+</html>

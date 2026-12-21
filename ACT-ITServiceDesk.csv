@@ -1,0 +1,13 @@
+section,name,link,iconName
+service,Service Requests,https://atlanticcountyinstituteofthelpdesk.freshservice.com/support/catalog/items,support_agent
+knowledge,Knowledge Base,https://atlanticcountyinstituteofthelpdesk.freshservice.com/support/solutions/23000038225,local_library
+service,Student Chromebook Support,https://servicedesk.acitech.org/support/catalog/items/606,laptop_chromebook
+service,New Software Request,https://servicedesk.acitech.org/support/catalog/items/379,install_desktop
+service,Website Update Request,https://atlanticcountyinstituteofthelpdesk.freshservice.com/support/catalog/items/84,web
+service,Unblock or Block Website Request,https://servicedesk.acitech.org/support/catalog/items/86,block
+service,Grade Change Request Form,https://acitech.jotform.com/243034263958965,grading
+service,Create a ticket,https://servicedesk.acitech.org/support/tickets/new,confirmation_number
+knowledge,Device Exchange for a Student,https://scribehow.com/o/bUZXFZiURq-a2982J8jxkg/viewer/Requesting_Device_Exchange_for_a_Student__G9fcPSEmTg6WDaOmFcKDhw?back_to=/workspace%23documents,swap_horiz
+knowledge,Reset Student Password,https://scribehow.com/o/bUZXFZiURq-a2982J8jxkg/viewer/Reset_a_Student_Password_on_ACIT_Service_Desk__UjqLRHPrQ-C1habodpvaTg?referrer=documents,lock_reset
+knowledge,Parent Portal Reset,https://scribehow.com/o/bUZXFZiURq-a2982J8jxkg/viewer/Parent__Portal_Reset__cnULs0rMSp6o-MT2mhhA-g?referrer=documents,family_restroom
+knowledge,Multifactor Authentication,https://atlanticcountyinstituteofthelpdesk.freshservice.com/support/solutions/articles/23000147947-Multifactor-Authentication-ACIT,verified_user
